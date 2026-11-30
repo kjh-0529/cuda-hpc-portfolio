@@ -12,6 +12,7 @@ Each project starts from a simple, correct baseline and improves it one step at 
 | 2 | [LLM kernels: Softmax & LayerNorm](02-llm-kernels/) | Warp-level reductions, kernel fusion, PyTorch C++/CUDA extension | Memory copy, PyTorch | Done |
 | 3 | [Distributed training with PyTorch DDP](03-ddp-training/) | Multi-GPU training, NCCL communication, mixed precision, scaling analysis | 1 GPU | Done |
 | 4 | [Memory bandwidth benchmarking](04-memory-bandwidth/) | STREAM-style kernels on GPU (and CPU): block size, device / managed / host memory, % of theoretical peak | Theoretical peak, cudaMemcpy | Done |
+| 5 | [RAG with citations](05-rag-citations/) | Retrieval-augmented QA that cites its sources and abstains when unsure, scored against SQuAD v2 gold paragraphs: recall@k, citation precision, abstention; CPU vs GPU embedding | Plain RAG prompt | Code ready, GPU runs pending |
 
 ## Results summary
 
@@ -60,6 +61,7 @@ common/          error checks, GPU timer, result verification
 01-sgemm/        SGEMM kernels, benchmark, results
 02-llm-kernels/  Softmax / LayerNorm kernels and PyTorch extension
 03-ddp-training/ small GPT trained on 1 and 2 GPUs with PyTorch DDP
+05-rag-citations/ RAG pipeline with citations, scored against SQuAD v2
 ```
 
 ## How this was built
